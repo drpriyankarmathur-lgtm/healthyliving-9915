@@ -1,0 +1,318 @@
+# AI Smart Fridge – HTML Code
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Smart Fridge</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#081120,#1b2b5a,#5c1d91);
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px 20px;
+}
+
+header h1{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:15px;
+    background:linear-gradient(to right,#00fff7,#8ef9ff,#ffffff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+header p{
+    color:#dcdde1;
+    font-size:20px;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+    padding:40px 8%;
+}
+
+.hero img{
+    width:420px;
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(0,255,255,0.3);
+    transition:0.4s;
+}
+
+.hero img:hover{
+    transform:scale(1.03);
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero-text h2{
+    font-size:42px;
+    margin-bottom:20px;
+    color:#00fff7;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    color:#ecf0f1;
+    margin-bottom:18px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:12px;
+    background:#00fff7;
+    color:#000;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+.features{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:46px;
+    margin-bottom:50px;
+    color:#00fff7;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:25px;
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+    transition:0.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:rgba(0,255,247,0.12);
+}
+
+.card h3{
+    font-size:24px;
+    margin-bottom:15px;
+    color:#00fff7;
+}
+
+.card p{
+    color:#f5f6fa;
+    line-height:1.7;
+}
+
+.extra{
+    padding:40px 8% 80px;
+}
+
+.extra-box{
+    background:rgba(255,255,255,0.07);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.extra-box h2{
+    font-size:40px;
+    margin-bottom:20px;
+    color:#00fff7;
+}
+
+.extra-box p{
+    font-size:19px;
+    line-height:1.9;
+    color:#ecf0f1;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#05070d;
+    color:#aaa;
+    font-size:15px;
+}
+
+@media(max-width:768px){
+
+header h1{
+    font-size:42px;
+}
+
+.hero-text h2{
+    font-size:34px;
+}
+
+.section-title{
+    font-size:36px;
+}
+
+.hero img{
+    width:100%;
+    max-width:360px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AI Smart Fridge</h1>
+    <p>Healthy Living • Smart Wellbeing • Future Technology</p>
+</header>
+
+<section class="hero">
+
+    <!-- Replace with your fridge image -->
+    <img src="fridge.png" alt="AI Smart Fridge">
+
+    <div class="hero-text">
+        <h2>Your Intelligent Home Companion</h2>
+
+        <p>
+            The AI Smart Fridge is more than a refrigerator. It connects with your smart appliances,
+            monitors your health habits, tracks screen time, and helps you maintain a balanced lifestyle.
+        </p>
+
+        <p>
+            Accessible from your mobile phone, it gives weather updates, food stock alerts,
+            water reminders, diet suggestions, and smart notifications — just like a smartphone.
+        </p>
+
+        <a href="#features" class="btn">Explore Features</a>
+    </div>
+
+</section>
+
+<section class="features" id="features">
+
+    <h2 class="section-title">AI Features</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>📱 Mobile Access</h3>
+            <p>
+                Control and monitor your fridge remotely using your smartphone anytime and anywhere.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⏱ Screen Time Tracker</h3>
+            <p>
+                Records daily screen time and sends notifications when usage exceeds 2 hours.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🥗 Diet Management</h3>
+            <p>
+                Suggests healthy meals, tracks calories, and maintains your nutrition goals.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Water Intake Reminder</h3>
+            <p>
+                Reminds you to drink water regularly and keeps track of daily intake.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌦 Live Weather Updates</h3>
+            <p>
+                Displays real-time weather forecasts and temperature information instantly.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🛒 Smart Food Stock</h3>
+            <p>
+                Detects food availability and alerts you when supplies are running low.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🔔 Smart Notifications</h3>
+            <p>
+                Gives reminders for tasks, schedules, appointments, and daily activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 AI Assistant</h3>
+            <p>
+                Performs smartphone-like functions including voice assistance, notes, and reminders.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="extra">
+
+    <div class="extra-box">
+
+        <h2>Future of Smart Wellbeing</h2>
+
+        <p>
+            Combining artificial intelligence with healthy living, the AI Smart Fridge creates a smart ecosystem
+            for your home. It connects appliances, improves lifestyle habits, tracks digital wellness,
+            and makes daily life easier with intelligent automation.
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 AI Smart Fridge | Designed for Healthy Living & Smart Wellbeing<br><br>Submitted as a School Project on Healthy Living and Smart Wellbeing.
+</footer>
+
+</body>
+</html>
+```
